@@ -1,0 +1,19 @@
+/**
+ * Fichier de styles CSS utilisé pour la mise en page de la page HTML du projet Phaser.
+ * Ce fichier est destiné à la conception de la page HTML et à la gestion des styles de la fenêtre du navigateur,
+ * mais il ne doit pas s'appliquer au jeu en lui-même, le design du jeu doit être géré par le moteur Phaser.js
+ * pour suivre les bonnes pratiques de développement avec ce moteur.
+ */
+
+* {
+    position:relative;
+    margin:0;
+    padding:0;
+}
+
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #000;
+}
